@@ -28,6 +28,9 @@ The session token is tied to *your login* of Advent of Code, which means this re
 - 2025 (Go):
   - [Instructions](2025/README.md)
   - [Solutions](2025/solutions)
+- 2026 (Haskell):
+  - [Instructions](2026/README.md)
+  - [Solutions]()
 
 ## Progress
 - 2015: 42 Stars
