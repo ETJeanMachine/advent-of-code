@@ -1,6 +1,4 @@
-module Input
-    ( someFunc
-    ) where
+module Input (fetchInput) where
 
-someFunc :: IO ()
-someFunc = putStrLn "someFunc"
+fetchInput :: IO ()
+fetchInput = putStr "input (not) fetched"
