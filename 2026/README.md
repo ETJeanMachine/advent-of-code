@@ -8,7 +8,7 @@ haskell website if that works for you.
 In order to run this project, run:
 ```bash
 cabal build
-cabal run solutions-exe -- <DAY>
+cabal run aoc2026 -- <DAY>
 ```
 
 Where day corresponds to the day for advent of code you want to solve for the solution for 2026.
